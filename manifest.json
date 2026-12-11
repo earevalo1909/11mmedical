@@ -1,0 +1,11 @@
+{
+  "name": "11M Medical Gestión",
+  "short_name": "11M Gestión",
+  "description": "Sistema de gestión comercial 11M Medical",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#102b46",
+  "icons": []
+}

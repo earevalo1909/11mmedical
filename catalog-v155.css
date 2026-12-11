@@ -1,0 +1,11 @@
+/* Extensión visual integrada en Productos v1.55 */
+.cv155-head{border:1px solid var(--line);background:#f4f8f7;border-radius:14px;padding:13px;margin:8px 0 15px}
+.cv155-head h3{margin:0 0 5px;font-size:16px}.cv155-head small{color:var(--muted)}.cv155-price{font-size:22px;font-weight:750;color:var(--blue);margin-top:8px}
+.cv155-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:10px 0 14px}
+.cv155-grid button{min-width:0;white-space:normal;min-height:42px}
+.cv155-note{background:#f1f6f5;padding:12px;border-radius:10px;color:var(--text);font-size:13px;line-height:1.5;margin:10px 0}
+.cv155-alert{padding:10px;background:#fff0f0;border:1px solid #ebbbbb;border-radius:8px;color:#ab3535}
+.cv155-profit{padding:12px;border:1px solid var(--line);border-radius:12px;margin:12px 0;font-size:14px;background:#fff}
+.cv155-profit small{display:block;line-height:1.5;color:var(--muted);margin-top:6px}
+.cv155-image{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:10px 2px}
+.cv155-image img{width:70px;height:64px;object-fit:contain;border-radius:7px}.cv155-image small{flex:1;word-break:break-word}.cv155-warning{display:block;margin:10px 0;color:#96530a;line-height:1.5}

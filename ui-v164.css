@@ -1,0 +1,61 @@
+/* 11M Medical Gestión v1.64 — diseño funcional, liviano y consistente. */
+:root{--ui164-ink:#142e52;--ui164-teal:#07968c;--ui164-blue:#276dda;--ui164-violet:#7356d6;--ui164-outline:#d5e4f2}
+html,body{background:#eef5ff!important}
+.screen#appScreen{background:radial-gradient(circle at 90% 2%,#dbf2fe,transparent 38%),linear-gradient(170deg,#eff8ff 0%,#f8faff 65%,#f1f5ff 100%)!important}
+#appScreen #fab{display:none!important;visibility:hidden!important;pointer-events:none!important}
+/* Un solo acceso principal para dar de alta productos. */
+#page-products .ui164-product-heading{margin-bottom:12px!important}
+#page-products .ui164-admin-actions{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:9px;margin:0 0 17px}
+#page-products .ui164-admin-actions button{display:flex;align-items:center;justify-content:center;gap:5px;min-height:49px;padding:9px 7px;border-radius:15px;font-size:12px;font-weight:850;border:1px solid transparent;box-shadow:0 5px 0 rgba(21,67,122,.055),0 8px 14px rgba(30,83,141,.08)}
+#page-products .ui164-add-product{color:#fff;background:linear-gradient(115deg,#00a79b,#087f9b);border-color:#078a88!important}
+#page-products .ui164-import{color:#285f9b;background:#e5efff;border-color:#cddff7!important}
+#page-products .ui164-admin-actions button:active{transform:translateY(2px);box-shadow:0 2px 5px rgba(20,63,115,.08)}
+/* KPIs de lectura rápida, más pequeños que las acciones. */
+#page-products .ui156-inventory-stats{gap:7px!important}
+#page-products .ui156-inv-stat{padding:10px 6px!important;border-radius:14px!important;box-shadow:0 3px 0 rgba(22,70,120,.04)!important}
+#page-products .ui156-inv-stat span{font-size:9px!important;line-height:1.15!important}
+#page-products .ui156-inv-stat strong{font-size:19px!important}
+#page-products .ui156-inv-stat svg{width:18px!important;height:18px!important}
+#page-products .ui156-search-toolbar{margin-bottom:15px!important}
+#page-products .ui156-categories{margin-bottom:9px!important}
+#page-products .ui156-section-heading h2{font-size:16px!important}
+/* Fichas administrativas compactas: cero fotos y cero mensajes duplicados. */
+#page-products .ui156-product-list{gap:9px!important}
+#page-products .ui156-product-card{display:block!important;grid-template-columns:none!important;padding:13px 14px!important;border:1px solid #c6e6e4!important;border-left:4px solid #05a399!important;background:linear-gradient(112deg,#f0fbf8,#ffffff)!important;border-radius:17px!important;box-shadow:0 4px 0 rgba(16,87,128,.055),0 9px 15px rgba(17,71,124,.06)!important}
+#page-products .ui156-product-card:nth-child(3n+2){background:linear-gradient(112deg,#edf4ff,#ffffff)!important;border-color:#cbdcf7!important;border-left-color:#3978de!important}
+#page-products .ui156-product-card:nth-child(3n){background:linear-gradient(112deg,#f4efff,#ffffff)!important;border-color:#ded4f7!important;border-left-color:#8666da!important}
+#page-products .ui156-product-info{width:100%!important}
+#page-products .ui156-product-top{align-items:flex-start!important;flex-wrap:nowrap!important}
+#page-products .ui156-product-top h3{font-size:14px!important;line-height:1.35!important;flex:1 1 auto!important;margin:0 0 5px!important;max-width:none!important}
+#page-products .ui156-product-info p{font-size:11px!important;margin:0 0 12px!important}
+#page-products .ui164-card-end{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;border-top:1px solid #dfe9f4}
+#page-products .ui156-product-price{font-size:20px!important;color:#078a87!important;white-space:nowrap}
+#page-products .ui156-product-card:nth-child(3n+2) .ui156-product-price{color:#256cc7!important}
+#page-products .ui156-product-more{margin:0!important;padding:0!important;border:0!important;display:flex;gap:7px!important;justify-content:flex-end!important}
+#page-products .ui156-product-more button{font-size:11px!important;padding:8px 10px!important;min-height:34px;border-radius:10px!important;background:#ffffff!important;border:1px solid #d1e1f0!important;white-space:nowrap;color:#2a5c95!important;font-weight:850!important}
+#page-products .ui156-product-more button:last-child{background:#dff3f0!important;color:#087a76!important;border-color:#c4e6de!important}
+#page-products .ui156-product-photo,#page-products .ui156-msg-actions{display:none!important}
+/* Catálogo de atención comercial sin imágenes. El producto abre su ficha de mensajes. */
+#page-catalogo .ui157-grid{gap:9px!important}
+#page-catalogo .ui157-item{border-left:4px solid #05a399!important;background:linear-gradient(110deg,#f0faf7,#ffffff)!important;padding:14px 15px!important;border-radius:16px!important;box-shadow:0 4px 0 rgba(15,82,114,.04),0 8px 14px rgba(18,64,112,.06)!important}
+#page-catalogo .ui157-item:nth-child(3n+2){background:linear-gradient(110deg,#edf4ff,#ffffff)!important;border-color:#cfddf5!important;border-left-color:#3b7bdd!important}
+#page-catalogo .ui157-item:nth-child(3n){background:linear-gradient(110deg,#f4efff,#ffffff)!important;border-color:#e2d8f9!important;border-left-color:#8463dc!important}
+#page-catalogo .ui157-item-top{padding-right:26px!important;min-height:64px;display:flex!important;align-items:center!important}
+#page-catalogo .ui157-item-summary{width:100%}
+#page-catalogo .ui157-item-summary h3{font-size:14px!important;line-height:1.35!important;margin:0 0 5px!important}
+#page-catalogo .ui157-item-sub{font-size:11px!important;color:#607c98!important}
+#page-catalogo .ui157-item-money{font-size:19px!important;color:#068c88!important;margin-top:6px!important;display:block!important}
+#page-catalogo .ui157-product-photo{display:none!important}
+/* Comparación ligera y ficha sin foto de cabecera; fotos accesibles solo al solicitarlas expresamente. */
+#page-compare158 .ui158-photo,#page-compare158 .ui158-compare-row .ui158-photo,#page-catalogoDetalle .ui158-detail-photo{display:none!important}
+#page-compare158 .ui158-compare-row{gap:9px!important}
+#page-catalogoDetalle .ui158-detail{background:linear-gradient(120deg,#e7f5fd,#f3fbf8)!important;border-left:4px solid #00a295!important}
+/* Menú: secciones bien diferenciadas, sin apartado redundante de pagos y envíos. */
+.ui158-menugroup{padding-bottom:8px!important}
+.ui158-menutitle{margin-top:18px!important;font-size:10.5px!important;color:#247a9b!important}
+.ui158-menugroup button{min-height:44px!important;font-size:13px!important}
+.ui158-menugroup button.active{background:#e0efff!important;box-shadow:inset 3px 0 #1c70d2}
+.ui158-menugroup:nth-of-type(3){border-top:1px solid #e1eaf4}
+/* Form fields and press targets: friendly but professional elevation. */
+.btn.primary,.ui158-copy-prompt{box-shadow:0 5px 0 rgba(15,110,132,.14),0 9px 15px rgba(23,106,146,.12)!important}
+@media(max-width:380px){#page-products .ui164-admin-actions button{font-size:11px!important}#page-products .ui164-card-end{flex-wrap:wrap}#page-products .ui156-product-more{width:100%;justify-content:space-between!important}#page-products .ui156-product-more button{flex:1}}

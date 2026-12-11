@@ -1,0 +1,4 @@
+/* v1.59: el botón flotante + se elimina visualmente en todas las pantallas */
+#appScreen #fab { display: none !important; visibility: hidden !important; pointer-events: none !important; }
+/* Mantener solo el acceso S/ que ya existe en la cabecera */
+#appScreen #quickMoney.hide { display: none !important; }
