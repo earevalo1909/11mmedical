@@ -1,0 +1,2 @@
+const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {};
+export { FIREBASE_CONFIG };
